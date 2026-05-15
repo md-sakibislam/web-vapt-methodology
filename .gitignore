@@ -1,0 +1,35 @@
+# Raw scan output — never publish client data
+*.txt
+*_results*
+*nmap*
+*wayback*
+*subdomains*
+*subfinder*
+*assetfinder*
+*httpx*
+
+# Reports with client data
+*.pdf
+*.docx
+*.xlsx
+*.csv
+
+# Burp Suite project files
+*.burp
+
+# Screenshots (may contain client URLs)
+screenshots/
+loot/
+exploitation/
+recon/
+
+# Environment and credential files
+.env
+*.key
+*.pem
+config.ini
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
