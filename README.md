@@ -133,6 +133,6 @@ Low      0 findings
 
 ## 📬 Connect With Me
 
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your email]
-- **TryHackMe / HackTheBox:** [Add your profile]
+- **LinkedIn:** https://www.linkedin.com/in/mdsakibislam/
+- **Email:** mdsakibislam.infosec@gmail.com
+- **HackTheBox:** Brewery
